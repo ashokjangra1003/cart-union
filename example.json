@@ -1,0 +1,10 @@
+{
+  "guest": {
+    "tea": 2
+  },
+  "account": {
+    "tea": 4,
+    "cup": 1
+  },
+  "cap": 5
+}
